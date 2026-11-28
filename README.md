@@ -1,7 +1,7 @@
 # Hi there, I'm Sc4rlx-Dev! 👋
 
 Welcome to my GitHub profile! I'm a passionate developer who loves building innovative projects, learning new technologies, and collaborating with awesome people.
-[![oer-raou's 42 stats](https://badge.mediaplus.ma/binary/oer-raou)](https://github.com/oakoudad/badge42)
+[![oer-raou's 42 stats](https://badge.mediaplus.ma/greenbinary/oer-raou)](https://github.com/oakoudad/badge42)
 [![42 Intra - oer-raou](https://img.shields.io/badge/42_Intra-oer--raou-00babc?style=flat&logo=42&logoColor=white)](https://profile.intra.42.fr/users/oer-raou)
 
 ---
