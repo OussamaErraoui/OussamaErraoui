@@ -1,11 +1,13 @@
 # Hi there, I'm Sc4rlx-Dev! 👋
 
 Welcome to my GitHub profile! I'm a passionate developer who loves building innovative projects, learning new technologies, and collaborating with awesome people.
-[![oer-raou's 42 stats](https://badge.mediaplus.ma/binary/oer-raou)](https://github.com/oakoudad/badge42)
+
+[![oer-raou's 42 stats](https://badge.mediaplus.ma/binary/oer-raou?v=1)](https://github.com/oakoudad/badge42)
+
 ---
 
 ## 🔧 Technologies & Tools
-- **Languages**: C , Python, JavaScript, Golang
+- **Languages**: C, Python, JavaScript, Golang
 - **Frameworks**: React, Node.js
 - **Tools**: Git, Docker, Kubernetes
 - **Databases**: MySQL, PostgreSQL, MongoDB
@@ -16,7 +18,6 @@ Welcome to my GitHub profile! I'm a passionate developer who loves building inno
 Here are some of the cool projects I've been working on: 
 
 Soon..
-
 
 ---
 
@@ -36,12 +37,3 @@ graph TD;
     Backend-->Node.js;
     Backend-->Go;
     Systems-->C;
-```
-
-
-## 💬 Let's Connect
-- 💼 [LinkedIn](https://www.linkedin.com/in/oussama-er-raoui/)
-- 🌐 [Portfolio](-)
-- 📧 [Email](itsscarl2022@gmail.com)
-
-Feel free to explore my repositories and connect with me! 😊
